@@ -1,49 +1,89 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Datenschutzerklärung – FitLife</title>
-    <style>
-        body { font-family: -apple-system, sans-serif; max-width: 680px; margin: 40px auto; padding: 0 20px; color: #1c1c1e; line-height: 1.6; }
-        h1 { font-size: 28px; } h2 { font-size: 18px; margin-top: 32px; }
-        p, li { font-size: 15px; color: #3a3a3c; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Datenschutzerklärung – FitLife</title>
+  <style>
+    body { font-family: -apple-system, sans-serif; max-width: 680px; margin: 40px auto; padding: 0 20px; color: #1c1c1e; line-height: 1.6; }
+    h1 { font-size: 28px; } h2 { font-size: 18px; margin-top: 32px; }
+    p, li { font-size: 15px; color: #3a3a3c; }
+  </style>
 </head>
 <body>
-    <h1>Datenschutzerklärung</h1>
-    <p><strong>FitLife</strong> – Letzte Aktualisierung: Mai 2026</p>
 
-    <h2>1. Verantwortlicher</h2>
-    <p>Iljas Halimi<br>
-    E-Mail: fitlife.app@outlook.de</p>
+  <h1>Datenschutzerklärung</h1>
+  <p>Stand: Mai 2026</p>
 
-    <h2>2. Welche Daten werden erfasst?</h2>
-    <p>Die App speichert folgende Daten ausschließlich lokal auf deinem Gerät:</p>
-    <ul>
-        <li>Name, Alter, Geschlecht, Körpergröße, Körpergewicht</li>
-        <li>Fitnessziel und Aktivitätslevel</li>
-        <li>Trainingseinheiten und -pläne</li>
-        <li>Ernährungstagebuch und Lebensmitteldaten</li>
-        <li>Gewichtsverläufe</li>
-    </ul>
+  <h2>1. Verantwortlicher</h2>
+  <p>Verantwortlicher im Sinne der DSGVO ist:<br>
+  Iljas Halimi<br>
+  E-Mail: <a href="mailto:fitlife.app@outlook.de">fitlife.app@outlook.de</a></p>
 
-    <h2>3. Wo werden die Daten gespeichert?</h2>
-    <p><strong>Lokal auf deinem Gerät:</strong> Alle persönlichen Daten (Profil, Trainings, Ernährung) werden ausschließlich lokal auf deinem iPhone gespeichert und verlassen dein Gerät nicht.</p>
-    <p><strong>Supabase (Community-Datenbank):</strong> Wenn du ein Lebensmittel zur Community-Datenbank beiträgst, werden ausschließlich die Nährwertinformationen des Lebensmittels (kein Nutzerprofil) auf einem Server gespeichert.</p>
-    <p><strong>Open Food Facts:</strong> Bei der Lebensmittelsuche werden Anfragen an die Open Food Facts API gesendet. Dabei wird kein Nutzerprofil übermittelt.</p>
+  <h2>2. Welche Daten werden verarbeitet?</h2>
+  <p>FitLife verarbeitet ausschließlich Daten, die du aktiv eingibst:</p>
+  <ul>
+    <li><strong>Profildaten:</strong> Name, Alter, Körpergröße, Gewicht, Geschlecht und Fitnessziel.</li>
+    <li><strong>Trainingsdaten:</strong> Trainingseinheiten, Übungen, Sätze, Wiederholungen und Gewichte.</li>
+    <li><strong>Ernährungsdaten:</strong> Mahlzeiten, Lebensmittel und Nährwertangaben.</li>
+    <li><strong>Lebensmitteleinreichungen:</strong> Wenn du ein neues Lebensmittel zur Community-Datenbank beiträgst, wird dieser Datensatz in unserer Supabase-Datenbank gespeichert.</li>
+  </ul>
+  <p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. a DSGVO (Einwilligung durch aktive Nutzung). Lebensmitteleinreichungen ebenfalls Art. 6 Abs. 1 lit. a DSGVO.</p>
 
-    <h2>4. Datenweitergabe an Dritte</h2>
-    <p>Deine persönlichen Daten werden nicht an Dritte verkauft oder weitergegeben.</p>
+  <h2>3. Lokale Datenspeicherung</h2>
+  <p>Deine persönlichen Daten (Profil, Trainingseinheiten, Mahlzeiten) werden ausschließlich lokal auf deinem Gerät gespeichert und verlassen es nicht.</p>
+  <p><strong>Speicherdauer:</strong> Die Daten bleiben gespeichert, bis du die App deinstallierst oder sie manuell löschst.</p>
 
-    <h2>5. Benachrichtigungen</h2>
-    <p>Falls du Erinnerungen aktivierst, werden lokale Benachrichtigungen auf deinem Gerät geplant. Es werden keine Daten an externe Server übermittelt.</p>
+  <h2>4. Externe Dienste</h2>
 
-    <h2>6. Deine Rechte (DSGVO)</h2>
-    <p>Du hast das Recht auf Auskunft, Berichtigung und Löschung deiner Daten. Da alle persönlichen Daten lokal auf deinem Gerät gespeichert sind, kannst du sie jederzeit durch Deinstallation der App vollständig löschen.</p>
+  <h3 style="font-size:16px;margin-top:20px;">Open Food Facts</h3>
+  <p>Für die Lebensmittelsuche nutzt FitLife die öffentliche API von Open Food Facts. Dabei wird der Suchbegriff oder Barcode übermittelt – keine personenbezogenen Daten wie Name oder Gerätekennungen.<br>
+  <strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse).</p>
 
-    <h2>7. Kontakt</h2>
-    <p>Bei Fragen zum Datenschutz erreichst du uns unter:<br>
-    <a href="mailto:fitlife.app@outlook.de">fitlife.app@outlook.de</a></p>
+  <h3 style="font-size:16px;margin-top:20px;">Supabase (Community-Lebensmitteldatenbank)</h3>
+  <p>Eingereichte Lebensmitteldaten werden in einer Supabase-Datenbank gespeichert. Supabase Inc. ist ein US-Unternehmen; Server für EU-Nutzer befinden sich in der Regel in Frankfurt (AWS eu-central-1). Für Übermittlungen in die USA gelten EU-Standardvertragsklauseln (Art. 46 Abs. 2 lit. c DSGVO). Weitere Infos: <a href="https://supabase.com/privacy" target="_blank">supabase.com/privacy</a>.<br>
+  <strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. a DSGVO. Einträge können per E-Mail gelöscht werden.</p>
+
+  <h2>5. Apple Health (HealthKit)</h2>
+  <p>FitLife kann mit deiner ausdrücklichen Zustimmung Körpergewicht und Trainingseinheiten aus Apple Health lesen und dorthin schreiben. Der Zugriff erfolgt über den systemseitigen Apple-Berechtigungsdialog und kann jederzeit unter Einstellungen → Datenschutz → Health widerrufen werden. Gesundheitsdaten verlassen dein Gerät nicht.<br>
+  <strong>Rechtsgrundlage:</strong> Art. 9 Abs. 2 lit. a DSGVO (ausdrückliche Einwilligung für Gesundheitsdaten).</p>
+
+  <h2>6. Kamera &amp; Barcode-Scanner</h2>
+  <p>Die Kamera wird ausschließlich zum Scannen von Lebensmittel-Barcodes genutzt. Es werden keine Bilder gespeichert oder übertragen. Nur der erkannte Barcode-Wert wird zur Produktsuche an Open Food Facts weitergegeben. Die Berechtigung kann jederzeit in den iPhone-Einstellungen entzogen werden.<br>
+  <strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. a DSGVO.</p>
+
+  <h2>7. In-App-Käufe</h2>
+  <p>Zahlungen werden ausschließlich über Apples In-App-Purchase-System abgewickelt. FitLife erhält und speichert keine Zahlungsdaten. Es gelten Apples Datenschutzrichtlinien: <a href="https://www.apple.com/legal/privacy" target="_blank">apple.com/legal/privacy</a>.</p>
+
+  <h2>8. Deine Rechte (DSGVO)</h2>
+  <ul>
+    <li><strong>Auskunft (Art. 15):</strong> Welche Daten wir über dich gespeichert haben.</li>
+    <li><strong>Berichtigung (Art. 16):</strong> Korrektur unrichtiger Daten.</li>
+    <li><strong>Löschung (Art. 17):</strong> Löschung deiner Daten.</li>
+    <li><strong>Einschränkung der Verarbeitung (Art. 18):</strong> Einschränkung unter bestimmten Voraussetzungen.</li>
+    <li><strong>Datenübertragbarkeit (Art. 20):</strong> Daten in maschinenlesbarem Format erhalten.</li>
+    <li><strong>Widerspruch (Art. 21):</strong> Widerspruch gegen Verarbeitung auf Basis berechtigten Interesses.</li>
+    <li><strong>Widerruf einer Einwilligung:</strong> Jederzeit mit Wirkung für die Zukunft möglich.</li>
+  </ul>
+  <p>Zur Ausübung deiner Rechte: <a href="mailto:fitlife.app@outlook.de">fitlife.app@outlook.de</a></p>
+
+  <h2>9. Beschwerderecht bei der Aufsichtsbehörde</h2>
+  <p>Du hast das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77 DSGVO), z.B.:<br>
+  Der Landesbeauftragte für Datenschutz und Informationsfreiheit Baden-Württemberg<br>
+  <a href="https://www.baden-wuerttemberg.datenschutz.de" target="_blank">www.baden-wuerttemberg.datenschutz.de</a><br>
+  Alternativ die Behörde deines Bundeslandes.</p>
+
+  <h2>10. Keine Weitergabe an Dritte</h2>
+  <p>Daten werden nicht an Dritte weitergegeben – außer im in dieser Erklärung beschriebenen Umfang (Supabase, Open Food Facts, Apple).</p>
+
+  <h2>11. Keine automatisierte Entscheidungsfindung</h2>
+  <p>FitLife verwendet kein Profiling oder automatisierte Entscheidungsfindung im Sinne von Art. 22 DSGVO.</p>
+
+  <h2>12. Änderungen</h2>
+  <p>Diese Datenschutzerklärung kann bei Bedarf angepasst werden. Die aktuelle Version ist stets unter dieser URL abrufbar.</p>
+
+  <h2>13. Kontakt</h2>
+  <p><a href="mailto:fitlife.app@outlook.de">fitlife.app@outlook.de</a></p>
+
 </body>
 </html>
